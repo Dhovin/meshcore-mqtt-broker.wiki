@@ -1,4 +1,4 @@
-[Home]()
+[Home](https://github.com/Dhovin/meshcore-mqtt-broker/wiki)
 
 This guide shows you how to deploy the MQTT broker on a server (Dokploy, Docker, bare metal, VPS, etc.) and expose it securely over the internet with TLS using Cloudflare Tunnels.
 
